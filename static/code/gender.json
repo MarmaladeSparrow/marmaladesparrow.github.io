@@ -1,0 +1,16 @@
+{
+    "_comment": "Gendered Terms Reference Document - Custom Pronouns can choose which ones of these get selected generally",
+
+    "romantic_casual": {"masc": "boyfriend", "fem": "girlfriend", "neu": "partner"},
+    "romantic_serious": {"masc": "husband", "fem": "wife", "neu": "spouse"},
+    "royalty_important": {"masc": "king", "fem": "queen", "neu": "monarch"},
+    "royalty_young": {"masc": "prince", "fem": "princess", "neu": "prinxe"},
+    "title": {"masc": "Mr", "fem": "Ms", "neu": "Mx"},
+    "catnoun": {"masc": "catboy", "fem": "catgirl", "neu": "catperson"},
+    "standard_noun": {"masc": "man", "fem": "woman", "neu": "person"},
+    "to_be_abbrev":{"masc": "'s", "fem": "'s", "neu": "'re"},
+    "to_be":{"masc": "is", "fem": "is", "neu": "are"},
+    "to_be_past_abbrev":{"masc": "'s", "fem": "'s", "neu": "'ve"},
+    "to_have":{"masc": "has", "fem": "has", "neu": "have"},
+    "to_do":{"masc": "does", "fem": "does", "neu": "do"}
+}
